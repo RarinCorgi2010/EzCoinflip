@@ -1,0 +1,295 @@
+messages:
+  broadcast:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &#E7BB46&n%player%&7 bet &#E7BB46$%amount% (/cf)"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  fight:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &#E7BB46&n%player1%&7 ⚔ &#E7BB46&n%player2%&7"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  cantenterselfbet:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cBạn không thể chấp nhận cược của chính mình!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  entered:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fBạn đã tạo một ván tung đồng xu! &8(&#7CFC00&n$%amount%&8)"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  canceled:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fBạn đã hủy cược tung đồng xu!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  cancelhelp:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fĐể hủy cược, gõ &6/cf cancel"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  receivedmoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46&#7CFC00+$%amount%"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  lostmoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46&c-$%amount%"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  notenoughmoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cBạn không có đủ tiền để tham gia!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  notenoughentermoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cSố tiền phải lớn hơn $%min-amount%!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  toomuchentermoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cSố tiền phải nhỏ hơn hoặc bằng $%max-amount%!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  alreadyinbet:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cBạn đã có một cược đang hoạt động!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  notinbet:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cBạn không có cược nào đang hoạt động!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  toggle-on:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46&fThông báo coin flip đã bị &ctắt&f."]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  toggle-off:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46&fThông báo coin flip đã được &abật&f."]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  reloadsuccess:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fCấu hình đã được tải lại thành công!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  usage:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fCách dùng: /coinflip <số tiền>"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  betnotfound:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cCược này không còn tồn tại!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  playeroffline:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cNgười chơi đã offline. Bạn không thể bắt đầu ván này."]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  randomnobets:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cHiện không có ván cược nào đang chờ!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  randomnoaffordable:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cBạn không đủ tiền để tham gia bất kỳ ván cược nào!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []

@@ -1,0 +1,22 @@
+name: EzCoinFlip
+version: 1.0
+main: com.ezcoinflip.EzCoinFlip
+api-version: 1.21
+folia-supported: true
+description: A smooth and beautiful CoinFlip plugin with GUI and animations.
+authors: [RarinNE - ezstudio]
+softdepend: [Vault]
+
+commands:
+  coinflip:
+    description: Open the CoinFlip menu or create a bet
+    usage: /coinflip [amount|cancel|reload|toggle]
+    aliases: [cf]
+
+permissions:
+  ezcoinflip.use:
+    description: Allows using /coinflip
+    default: true
+  ezcoinflip.reload:
+    description: Allows reloading the plugin
+    default: op

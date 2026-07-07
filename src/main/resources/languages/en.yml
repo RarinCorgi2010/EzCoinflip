@@ -1,0 +1,295 @@
+messages:
+  fight:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &#00c1fe%player1%&7 ⚔ &#00c1fe%player2%&7 (/cf)"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  broadcast:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f from &#E7BB46&n%player%&7 bet &#7CFC00&n$%amount%"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  cantenterselfbet:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cYou cannot accept your own bet!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  entered:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fYou have created a coin flip! &8(&#7CFC00&n$%amount%&8)"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  canceled:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fYou removed your coin flip bet!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  cancelhelp:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fTo remove a coin flip, type &6/cf cancel"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  receivedmoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46&#7CFC00+$%amount%"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  lostmoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46&c-$%amount%"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  notenoughmoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cYou do not have enough money to participate!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  notenoughentermoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cThe amount must be greater than $%min-amount%!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  toomuchentermoney:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cThe amount must be less than or equal to $%max-amount%!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  alreadyinbet:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cYou already have an active bet!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  notinbet:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cYou are not in the coin flip menu!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  toggle-on:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46&fCoin flip broadcasts are now &cdisabled&f."]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  toggle-off:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46&fCoin flip broadcasts are now &aenabled&f."]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  reloadsuccess:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fConfig was successfully reloaded!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  usage:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &fUsage: /coinflip <amount>"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  betnotfound:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cThe selected coin flip no longer exists!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  playeroffline:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cThe player is offline. You cannot start this coin flip."]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  randomnobets:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cThere are no active coin flip bets to join!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []
+  randomnoaffordable:
+    module:
+      chat:
+        enabled: true
+        message: ["&#E7BB46%prefix%&f &cYou cannot afford any of the current bets!"]
+      actionbar:
+        enabled: false
+        message: []
+      title:
+        enabled: false
+        message: []
+      subtitle:
+        enabled: false
+        message: []

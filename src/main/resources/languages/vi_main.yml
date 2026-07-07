@@ -1,0 +1,52 @@
+rows: 6
+title: ᴄᴏɪɴꜰʟɪᴘ
+active-coinflip:
+  type: PLAYER_HEAD
+  name: '&#E7BB46%name%'
+  lore:
+  - ''
+  - '&fCược: &#7CFC00&n$%money%'
+  - ''
+  - '&fNhấn để chơi!'
+button-1:
+  type: ANVIL
+  slot: 49
+  name: '&#E7BB46ʟàᴍ ᴍớɪ'
+  lore:
+  - '&fNhấn để làm mới trang'
+button-2:
+  type: OAK_SIGN
+  slot: 53
+  name: '&#E7BB46ᴛạᴏ ɢᴀᴍᴇ'
+  lore:
+  - '&fNhấn để tạo game mới'
+button-3:
+  type: REDSTONE
+  slot: 48
+  name: '&#E7BB46ʜủʏ ʙỏ'
+  lore:
+  - '&fNhấn để hủy bỏ game hiện tại'
+button-4:
+  type: ORANGE_DYE
+  slot: 50
+  name: '&#E7BB46ɢᴀᴍᴇ ɴɢẫᴜ ɴʜɪêɴ'
+  lore:
+  - '&fNhấn để tham gia ngẫu nhiên'
+stats:
+  slot: 45
+  material: BOOK
+  display_name: '&#E7BB46ᴛʜốɴɢ ᴋê'
+  lore:
+  - '&7Thống kê CoinFlip của bạn'
+  - ''
+  - '&#E7BB46ᴛʜắɴɢ : &f{WINS}'
+  - '&#E7BB46ᴛʜᴜᴀ : &f{LOSSES}'
+  - '&#E7BB46ʟợɪ ɴʜᴜậɴ : &#7CFC00${PROFIT}'
+  - '&#E7BB46ᴛổɴɢ ᴛʜᴜᴀ : &c${TOTAL_LOSSES}'
+  - '&#E7BB46ᴛổɴɢ ᴄượᴄ : &f${TOTAL_GAMBLED}'
+  - ''
+sign-input:
+  line-1: ''
+  line-2: '^^^^^^^^^^^^^^'
+  line-3: '§eNhập số tiền'
+  line-4: '§7vào dòng đầu' 

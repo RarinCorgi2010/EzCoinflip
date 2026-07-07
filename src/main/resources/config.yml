@@ -1,0 +1,25 @@
+format-money:
+  k: K
+  m: M
+  b: B
+  t: T
+  show-2-0: false
+
+money-provider:
+  vault: true
+  playerpoints: false
+  coinsengine: false
+  currency: "shards"
+
+settings:
+  maxamount: 100000000000000000
+  minamount: 1
+  multi: 1.0
+  countdown: 3
+
+# Language setting — file must exist in plugins/EzCoinFlip/languages/<language>.yml
+# Bundled: en, vi
+language: "en"
+
+# Prefix used in all messages via %prefix% placeholder
+prefix: "&eᴄᴏɪɴғʟɪᴘ | &f"

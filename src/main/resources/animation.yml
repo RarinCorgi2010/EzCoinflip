@@ -1,0 +1,24 @@
+rows: 3
+title: 'ᴛʜᴇ ᴡɪɴɴᴇʀ ɪs...'
+speed:
+  # Starting tick delay between frames (lower = faster)
+  ticks: 8
+  # Total number of spin cycles before revealing winner
+  total-cycles: 20
+# Maximum simultaneous animations to prevent server lag
+max-concurrent: 5
+animationitem:
+  type: PLAYER_HEAD
+  name: '&#00c1fe%name%'
+  slot: 13
+winneritem:
+  type: LIME_STAINED_GLASS_PANE
+  name: '&#00f986ᴡɪɴɴᴇʀ: %name%'
+switch-player1:
+  filler:
+    type: LIME_STAINED_GLASS_PANE
+    name: ' '
+switch-player2:
+  filler:
+    type: RED_STAINED_GLASS_PANE
+    name: ' '

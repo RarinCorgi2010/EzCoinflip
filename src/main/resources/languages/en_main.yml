@@ -1,0 +1,52 @@
+rows: 6
+title: 'ᴄᴏɪɴꜰʟɪᴘ'
+active-coinflip:
+  type: PLAYER_HEAD
+  name: '&#00c1fe%name%'
+  lore:
+    - ''
+    - '&fBet: &#7CFC00&n$%money%'
+    - ''
+    - '&fClick to play!'
+button-1:
+  type: ANVIL
+  slot: 49
+  name: '&#E7BB46ʀᴇғʀᴇsʜ'
+  lore:
+    - '&fClick to refresh the page'
+button-2:
+  type: OAK_SIGN
+  slot: 53
+  name: '&#E7BB46ᴄʀᴇᴀᴛᴇ ɢᴀᴍᴇ'
+  lore:
+    - '&fClick to create a new game'
+button-3:
+  type: REDSTONE
+  slot: 48
+  name: '&#E7BB46ᴄᴀɴᴄᴇʟ'
+  lore:
+    - '&fClick to cancel your current game'
+button-4:
+  type: ORANGE_DYE
+  slot: 50
+  name: '&#E7BB46ʀᴀɴᴅᴏᴍ ɢᴀᴍᴇ'
+  lore:
+    - '&fClick to join a random game'
+stats:
+  slot: 45
+  material: BOOK
+  display_name: '&#E7BB46sᴛᴀᴛɪsᴛɪᴄs'
+  lore:
+    - '&7Your CoinFlip statistics'
+    - ''
+    - '&#E7BB46ᴡɪɴs : &f{WINS}'
+    - '&#E7BB46ʟᴏssᴇs : &f{LOSSES}'
+    - '&#E7BB46ᴘʀᴏꜰɪᴛ : &#7CFC00${PROFIT}'
+    - '&#E7BB46ᴛᴏᴛᴀʟ ʟᴏsᴛ : &c${TOTAL_LOSSES}'
+    - '&#E7BB46ᴛᴏᴛᴀʟ ɢᴀᴍʙʟᴇᴅ : &f${TOTAL_GAMBLED}'
+    - ''
+sign-input:
+  line-1: ''
+  line-2: '^^^^^^^^^^^^^^'
+  line-3: '§eEnter amount'
+  line-4: '§7on first line'
